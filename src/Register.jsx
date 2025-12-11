@@ -43,6 +43,9 @@ function loggedIn() {
         >
           Register
         </button>
+        <p>
+          <a href="/sign-in"> click here </a> to sign in
+        </p>
       </div>
     </>
   );

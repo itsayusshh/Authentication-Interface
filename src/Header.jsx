@@ -1,6 +1,12 @@
 import Register from "./Register.jsx";
 
-let isloggedIn = false;
+let isloggedIn = true;
+
+let signUp = window.location.pathname;
+
+if (signUp === "/sign-up") {
+  isloggedIn = false;
+}
 
 function form() {
   if (isloggedIn === false) {
@@ -41,6 +47,9 @@ function form() {
           >
             Login
           </button>
+            <p>
+              <a href="/sign-up"> click here </a> to sign up
+            </p>
         </div>
       </>
     );
